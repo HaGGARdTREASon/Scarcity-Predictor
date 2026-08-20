@@ -1,10 +1,3 @@
----
-title: Scarcity Predictor
-emoji: 📈
-colorFrom: indigo
-colorTo: purple
-sdk: docker
-pinned: false
----
+# Please check this link below, where the system is hosted
+https://huggingface.co/spaces/ARC917/Scarcity-predictor
 
-Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
