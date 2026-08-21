@@ -27,41 +27,7 @@ Energy & Fuel Trackers: Live automated price tracking and scarcity projections f
 Embedded Web Command Center: Built-in web terminal at the root route (/) rendering live execution logs, OSINT weather alerts, and formatted market output directly inside an interactive browser interface.
 
 🏗️ Model Architecture Flow
-
-                      ┌──────────────────────────┐
-                      │  OSINT Feeds & Scraping  │
-                      │  (Open-Meteo, RSS, Web)  │
-                      └─────────────┬────────────┘
-                                    │
-            ┌───────────────────────┴───────────────────────┐
-            ▼                                               ▼
-┌───────────────────────┐                       ┌───────────────────────┐
-│   Text Tokenizer      │                       │ Telemetry Feature     │
-│   (TF-IDF Vectorizer) │                       │ Scaler (Prices/Dates) │
-└───────────┬───────────┘                       └───────────┬───────────┘
-            │                                               │
-            ▼                                               ▼
-┌───────────────────────┐                       ┌───────────────────────┐
-│  Text DNN Sub-Network │                       │ 1D-Conv Telemetry     │
-└───────────┬───────────┘                       └───────────┬───────────┘
-            │                                               │
-            └───────────────────────┬───────────────────────┘
-                                    ▼
-                        ┌───────────────────────┐
-                        │   Attention Layer     │
-                        └───────────┬───────────┘
-                                    ▼
-                        ┌───────────────────────┐
-                        │     Fusion Layer      │
-                        └───────────┬───────────┘
-                                    │
-            ┌───────────────────────┴───────────────────────┐
-            ▼                                               ▼
-┌───────────────────────┐                       ┌───────────────────────┐
-│   Price Multiplier    │                       │   Scarcity Risk (%)   │
-│         Head          │                       │         Head          │
-└───────────────────────┘                       └───────────────────────┘
-
+<img width="662" height="810" alt="image" src="https://github.com/user-attachments/assets/030e1254-ec4b-4900-af6f-0a4ae37ce154" />
 
 🧰 Technology Stack
 
