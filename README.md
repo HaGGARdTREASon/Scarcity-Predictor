@@ -2,29 +2,31 @@
 
 Real-time agricultural commodity & energy scarcity forecasting driven by PyTorch neural attention fusion and automated OSINT threat intelligence.
 
-🌐 Live Demo
+🌐 Live Demo & Hosted Instance
 
-Experience the live web command center and real-time inference engine hosted on Hugging Face Spaces:
+Experience the live web command center and real-time inference engine hosted directly on Hugging Face Spaces:
 
 👉 Launch Live Demo on Hugging Face Spaces
 
-⚡ Overview
+⚡ System Overview
 
-OmniCommodity AI is a hybrid Machine Learning & Open-Source Intelligence (OSINT) engine designed to predict commodity prices and scarcity risks across Indian state mandis. By fusing real-time agricultural market data, live weather metrics, energy market trends, and automated RSS security threat feeds, it provides multi-variable scarcity forecasting via a resilient FastAPI server.
+OmniCommodity AI is a cutting-edge hybrid Machine Learning & Open-Source Intelligence (OSINT) engine engineered to forecast commodity prices and scarcity risks across Indian state mandis.
 
-🛠️ Key Features
+By dynamically fusing real-time agricultural market data, live regional weather telemetry, energy market trends, and automated RSS security threat feeds, it provides multi-variable, real-time scarcity predictions through a high-performance FastAPI server.
 
-Zero-Dependency Native HTML Parser: Uses a custom HTML parser built on Python's core html.parser library, completely bypassing fragile third-party engines like html5lib or lxml for 100% crash-free execution on Hugging Face Spaces and headless servers.
+🛠️ Key Architectural Features
 
-OSINT Security & Disaster Ingestion: Real-time RSS threat scoring analyzing national unrest, military alerts, severe weather warnings (cyclones, heatwaves, frost), and global energy crises.
+Zero-Dependency Native HTML Parser: Built on Python's core html.parser library, completely bypassing fragile third-party engines like html5lib or lxml to guarantee 100% crash-free execution on Hugging Face Spaces and headless Linux servers.
 
-Deep Neural Network Fusion (OmniCommodityNet): Dual-input PyTorch architecture combining TF-IDF text embeddings (DNN) with quantitative telemetry (1D-Conv + Dense) through a trainable attention layer.
+Real-time OSINT Security & Disaster Ingestion: Automated RSS feeds analyze national civil unrest, military alerts, severe weather events (cyclones, heatwaves, frost), and global energy crises to compute dynamic threat scores.
 
-Energy & Fuel Trackers: Live price tracking and scarcity projections for Petrol, Diesel, CNG, LPG, and Coal.
+Deep Neural Network Fusion (OmniCommodityNet): Dual-input PyTorch architecture combining TF-IDF text embeddings (DNN) with quantitative market telemetry (1D-Conv + Dense) through a trainable attention fusion layer.
 
-Embedded Web Command Center: Built-in web terminal at the root route (/) rendering live standard output logs directly inside an interactive browser UI.
+Energy & Fuel Trackers: Live automated price tracking and scarcity projections for Petrol, Diesel, CNG, LPG, and Coal.
 
-🏗️ System Architecture
+Embedded Web Command Center: Built-in web terminal at the root route (/) rendering live execution logs, OSINT weather alerts, and formatted market output directly inside an interactive browser interface.
+
+🏗️ Model Architecture Flow
 
                       ┌──────────────────────────┐
                       │  OSINT Feeds & Scraping  │
@@ -61,35 +63,35 @@ Embedded Web Command Center: Built-in web terminal at the root route (/) renderi
 └───────────────────────┘                       └───────────────────────┘
 
 
-🧰 Tech Stack
+🧰 Technology Stack
 
 Category
 
-Tools / Libraries
+Component / Library
 
-Deployment
+Hosted Platform
 
 Hugging Face Spaces
 
-Framework & API
+API Framework
 
 FastAPI, Uvicorn, Python 3.10+
 
-Deep Learning
+Deep Learning Engine
 
 PyTorch (torch.nn, torch.fft/Conv1d)
 
-Data Processing
+Data Processing & ML
 
 Pandas, NumPy, Scikit-Learn
 
-Web Scraping
+Web Scraping & Parsers
 
 Cloudscraper, Requests, html.parser (Standard Library)
 
 🚀 Local Installation & Setup
 
-If you wish to clone and run the application locally on your machine:
+Follow these steps to setup and execute the project locally on your system:
 
 1. Clone the Repository
 
@@ -104,7 +106,7 @@ pip install torch pandas numpy scikit-learn cloudscraper fastapi uvicorn request
 
 3. Verify Model Artifacts
 
-Ensure the following pre-trained weight files are placed in the root directory:
+Ensure the following pre-trained binaries are present in the project root directory:
 
 omni_scaler.pkl – Scikit-learn Feature Scaler
 
@@ -117,29 +119,29 @@ omni_commodity_master.pth – PyTorch Model State Dict
 python main.py
 
 
-Access the local interface at http://127.0.0.1:7860.
+Access the interactive local web dashboard at http://127.0.0.1:7860.
 
-📡 API Reference
+📡 API Reference & Endpoints
 
-1. Web Terminal Interface
+1. Interactive Web Command Center
 
 Endpoint: GET /
 
 Query Parameters:
 
-state (string, default: "West Bengal"): Indian state to evaluate.
+state (string, default: "West Bengal"): Indian state to analyze.
 
 days (integer, default: 30): Forecast horizon in days.
 
-Description: Renders a web terminal displaying real-time execution logs, OSINT weather alerts, and predicted price/scarcity tables.
+Description: Renders a web terminal displaying real-time system execution logs, OSINT alerts, and predicted commodity scarcity tables.
 
-2. REST Scarcity Analysis
+2. REST Scarcity Analysis Endpoint
 
 Endpoint: GET /analyze
 
 Query Parameters: state (required), days (optional, default: 30)
 
-Example Output:
+Sample Response:
 
 {
   "status": "success",
@@ -163,17 +165,17 @@ Example Output:
 }
 
 
-3. Direct Mandi Scrape
+3. Live Direct Mandi Scraper
 
 Endpoint: GET /scrape
 
 Query Parameters: state (required), commodity (optional)
 
-Description: Direct API access to raw, scraped mandi market pricing.
+Description: Provides direct API access to raw scraped mandi market pricing using the zero-dependency standard parser.
 
 🤝 Contributing
 
-Contributions, issues, and feature requests are welcome! Feel free to check the issues page.
+Contributions, issues, and feature requests are welcome! Feel free to check out the project issues page.
 
 📜 License
 
